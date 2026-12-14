@@ -12,7 +12,7 @@ CFLAGS=-O -Wall
 all: sl
 
 sl: sl.c sl.h
-	$(CC) $(CFLAGS) -o sl sl.c -lncurses
+	$(CC) $(CFLAGS) -o sl sl.c curses_shim.c --static
 
 clean:
 	rm -f sl
